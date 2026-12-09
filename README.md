@@ -80,6 +80,3 @@ Three classifiers trained with Google's no-code [Teachable Machine](https://teac
 
 Open any notebook in Google Colab and choose a GPU runtime (**Runtime → Change runtime type**). Datasets download automatically from TensorFlow Datasets or Hugging Face.
 
-<div align="center">
-<sub>Built as part of CMPE 258 (Deep Learning) · MS Software Engineering · San José State University · Spring 2025</sub>
-</div>
